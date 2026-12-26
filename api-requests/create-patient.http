@@ -1,0 +1,11 @@
+### Create new patient
+POST http://localhost:4000/patients/add
+Content-Type: application/json
+{
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "address": "123 Main Street",
+    "dateOfBirth": "1995-09-09",
+    "registerDate": "2026-11-12"
+}
+###
