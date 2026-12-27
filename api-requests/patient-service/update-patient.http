@@ -1,0 +1,10 @@
+### Update a patient
+PUT http://localhost:4000/patients/update/{id}
+Content-Type: application/json
+{
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "address": "123 Main Street",
+    "dateOfBirth": "1995-09-09"
+}
+###

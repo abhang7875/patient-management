@@ -22,6 +22,6 @@ public class PatientRequestDTO {
     @NotBlank(message="Date of Birth is required.")
     private String dateOfBirth;
 
-    @NotBlank(message = "Date of hire is required.")
+    @NotBlank(groups = CreatePatientValidator.class, message = "Date of registration is required.")
     private String registerDate;
 }
